@@ -51,12 +51,11 @@
     
         .form-tutors-time {
             writing-mode: vertical-rl;
-            text-orientation: sideways-right;
+            text-orientation: sideways;
             background-color: #f0f0f0;
             font-weight: bold;
             font-size: 20px;
-            width: 30px;
-        }
+            width: 50px;
         
 
         .time-header {
